@@ -1,0 +1,61 @@
+{
+  "personal_info": {
+    "first_name": "Jane",
+    "last_name": "Doe",
+    "email": "jane.doe@example.com",
+    "phone": "+1-415-555-0101",
+    "address": "123 Market St",
+    "city": "San Francisco",
+    "state": "CA",
+    "zip_code": "94105",
+    "country": "US",
+    "linkedin_url": "https://linkedin.com/in/janedoe",
+    "portfolio_url": "https://janedoe.dev",
+    "github_url": "https://github.com/janedoe"
+  },
+  "work_experience": [
+    {
+      "company": "Acme Corp",
+      "title": "Senior Software Engineer",
+      "start_date": "2021-03",
+      "end_date": null,
+      "description": "Led backend API development using Python and FastAPI. Scaled system to 10M req/day.",
+      "location": "San Francisco, CA"
+    },
+    {
+      "company": "Startup Inc",
+      "title": "Software Engineer",
+      "start_date": "2018-06",
+      "end_date": "2021-02",
+      "description": "Full-stack development with React and Node.js.",
+      "location": "New York, NY"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of California, Berkeley",
+      "degree": "Bachelor of Science",
+      "field_of_study": "Computer Science",
+      "graduation_year": 2018,
+      "gpa": 3.8
+    }
+  ],
+  "skills": [
+    "Python", "FastAPI", "React", "TypeScript", "PostgreSQL",
+    "Docker", "Kubernetes", "AWS", "REST APIs", "GraphQL"
+  ],
+  "years_of_experience": 6,
+  "desired_salary": "$180,000",
+  "available_start_date": "2025-02-01",
+  "willing_to_relocate": false,
+  "work_authorization": "US Citizen",
+  "custom_answers": {
+    "Why do you want to work here?": "I admire the company's mission to democratize AI and believe my backend expertise can help scale the platform.",
+    "Describe a challenging project you worked on": "At Acme I redesigned the authentication system reducing login latency by 60% while handling 10x traffic growth.",
+    "Are you willing to work in-office?": "Yes, I am open to hybrid arrangements."
+  },
+  "extra_fields": {
+    "referral_source": "LinkedIn",
+    "pronouns": "She/Her"
+  }
+}
